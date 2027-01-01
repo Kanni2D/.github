@@ -1,0 +1,51 @@
+name: Bug Report
+description: Report a rendering, rigging, format compatibility, UI, or crash issue in Kanni2D.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Description
+      description: Clearly describe what went wrong and what you expected to happen.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows (x64)
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Linux (Wayland / X11)
+        - Android (arm64-v8a)
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected Area
+      options:
+        - Modeling / Mesh Edit / Deformers
+        - Animation / Timeline / Graph Editor
+        - Rendering / Shaders / Blending / Masks
+        - File Formats (.cmo3 / .can3 / .moc3 / .psd)
+        - Physics3 / MotionSync / AI Auto-Rig
+        - Live Tracking / VTube Studio / Desktop Pet
+        - UI / Settings / Shortcuts
+        - CLI / Build / Packaging
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: visuals
+    attributes:
+      label: Screenshots / Logs
+      description: Attach screenshots, screen recordings, or console/log output if available.

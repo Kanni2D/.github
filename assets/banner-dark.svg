@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="52%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#18122B"/>
+    </linearGradient>
+    <radialGradient id="glowOrange" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 150) rotate(25) scale(360 220)">
+      <stop offset="0%" stop-color="#FF6B2B" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FF6B2B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(990 130) rotate(-18) scale(380 240)">
+      <stop offset="0%" stop-color="#3D87E8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#3D87E8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF6B2B"/>
+      <stop offset="50%" stop-color="#3D87E8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#glowOrange)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#glowBlue)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="19" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5"/>
+
+  <!-- Subtle Warp Deformer Cage Illustration (Right) -->
+  <g opacity="0.55" transform="translate(860, 44)">
+    <path d="M 20 26 C 95 6, 195 16, 270 36" stroke="#38BDF8" stroke-width="1.5" fill="none"/>
+    <path d="M 10 108 C 95 92, 195 104, 282 118" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+    <path d="M 24 196 C 102 184, 198 192, 266 206" stroke="#38BDF8" stroke-width="1.5" fill="none"/>
+    <path d="M 20 26 C 4 82, 6 144, 24 196" stroke="#38BDF8" stroke-width="1.5" fill="none"/>
+    <path d="M 146 16 C 138 80, 144 136, 152 191" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+    <path d="M 270 36 C 288 92, 284 150, 266 206" stroke="#38BDF8" stroke-width="1.5" fill="none"/>
+    <!-- Control nodes -->
+    <circle cx="20" cy="26" r="4.5" fill="#FF6B2B" stroke="#F8FAFC" stroke-width="1.5"/>
+    <circle cx="146" cy="16" r="4" fill="#38BDF8" stroke="#F8FAFC" stroke-width="1.3"/>
+    <circle cx="270" cy="36" r="4.5" fill="#10B981" stroke="#F8FAFC" stroke-width="1.5"/>
+    <circle cx="10" cy="108" r="4" fill="#38BDF8" stroke="#F8FAFC" stroke-width="1.3"/>
+    <circle cx="145" cy="104" r="5" fill="#F8FAFC" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="282" cy="118" r="4" fill="#38BDF8" stroke="#F8FAFC" stroke-width="1.3"/>
+    <circle cx="24" cy="196" r="4.5" fill="#FF6B2B" stroke="#F8FAFC" stroke-width="1.5"/>
+    <circle cx="152" cy="191" r="4" fill="#38BDF8" stroke="#F8FAFC" stroke-width="1.3"/>
+    <circle cx="266" cy="206" r="4.5" fill="#10B981" stroke="#F8FAFC" stroke-width="1.5"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <g transform="translate(72, 66)">
+    <rect x="0" y="0" width="236" height="28" rx="14" fill="#FF6B2B" fill-opacity="0.16" stroke="#FF6B2B" stroke-opacity="0.55"/>
+    <text x="16" y="18.5" fill="#FDBA74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8">CLEAN-ROOM RUST · WGPU</text>
+
+    <text x="0" y="92" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-1.2">Kanni2D</text>
+
+    <text x="0" y="132" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="500">
+      Professional 2D Rigging, Deformation, Physics3 &amp; Animation Studio
+    </text>
+
+    <rect x="0" y="154" width="380" height="3.5" rx="2" fill="url(#accent)"/>
+
+    <text x="0" y="188" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500">
+      Live2D Cubism 3.0–5.3 Interoperability  ·  Windows · macOS · Linux · Android  ·  VTube Studio &amp; Desktop Pet
+    </text>
+  </g>
+</svg>

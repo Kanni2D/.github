@@ -1,0 +1,21 @@
+name: Feature Request
+description: Propose a new editor tool, Cubism parity feature, format extension, or UI improvement.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature, workflow, or Cubism parity behavior you want added.
+    validations:
+      required: true
+  - type: textarea
+    id: usecase
+    attributes:
+      label: Use Case / Motivation
+      description: Explain how this helps artists, riggers, animators, or VTubers.
+  - type: textarea
+    id: reference
+    attributes:
+      label: References / Mockups
+      description: Optional screenshots, workflow diagrams, or file format details.
