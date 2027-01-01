@@ -37,7 +37,8 @@
 
 | Capability | **Kanni2D Community** | **Kanni2D Pro** |
 |---|---|---|
-| Price & Activation | 100% Free · No activation | License Key / Account / 42-Day Trial / Offline `.klic` / Floating |
+| Source & License | **Open-Source** (`MIT / Apache-2.0`) · Free | **Closed-Source** · Commercial Binary Release |
+| Activation | None required | License Key / Account / 42-Day Trial / Offline `.klic` / Floating |
 | Texture Atlas | 1 page, up to `2048×2048 px` | **Unlimited pages, up to `16384×16384 px`** |
 | Parts / ArtMeshes / Deformers | `50` / `100` / `50 Warp + 20 Rot` | **Unlimited** |
 | Parameters & Keyforms | `30` params, `3` keys/param | **Unlimited** |
