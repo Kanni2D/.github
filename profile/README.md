@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kanni2D/.github/main/assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kanni2D/.github/main/assets/banner-light.svg" />
-  <img src="https://raw.githubusercontent.com/Kanni2D/.github/main/assets/banner-dark.svg" width="100%" alt="Kanni2D — Clean-Room 2D Rigging, Deformation & Animation Studio" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kanni2D/.github/main/assets/banner-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kanni2D/.github/main/assets/banner-light.png" />
+  <img src="https://raw.githubusercontent.com/Kanni2D/.github/main/assets/banner-dark.png" width="100%" alt="Kanni2D — 2D Rigging, Deformation, Physics3 & Animation Studio" />
 </picture>
 
 <br/>
