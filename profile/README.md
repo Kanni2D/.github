@@ -33,6 +33,21 @@
 
 ---
 
+## Editions: Community vs. Pro
+
+| Capability | **Kanni2D Community** | **Kanni2D Pro** |
+|---|---|---|
+| Price & Activation | 100% Free · No activation | License Key / Account / 42-Day Trial / Offline `.klic` / Floating |
+| Texture Atlas | 1 page, up to `2048×2048 px` | **Unlimited pages, up to `16384×16384 px`** |
+| Parts / ArtMeshes / Deformers | `50` / `100` / `50 Warp + 20 Rot` | **Unlimited** |
+| Parameters & Keyforms | `30` params, `3` keys/param | **Unlimited** |
+| BlendShapes & Weight Constraints | — | **Full Support** |
+| Form Animation & MotionSync3 | — | **Included** |
+| AI Auto-Deformer & Auto-Face | — | **Included** |
+| Video, GIF & PNG Sequence Export | Still PNG (`≤ 1280×720`) | **Full Video / GIF / Sequence Export** |
+
+---
+
 ## Platforms & Ecosystem
 
 | Component | Description | Platforms |
