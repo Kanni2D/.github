@@ -49,6 +49,21 @@
 
 ---
 
+## Official Kanni2D SDK Ecosystem (19 Repositories)
+
+All Kanni2D SDKs share a single deterministic clean-room Rust evaluation core ([`KanniCoreSDK`](https://github.com/Kanni2D/KanniCoreSDK)) compiled to **C99/C++17 ABI**, **WebAssembly**, and **JNI**:
+
+| Category | Repositories |
+|---|---|
+| **Core & Format Specs** | [`KanniCoreSDK`](https://github.com/Kanni2D/KanniCoreSDK) (Rust → C ABI / WASM / JNI) · [`KanniSpecs`](https://github.com/Kanni2D/KanniSpecs) (Format Specs, JSON Schemas & Validator) |
+| **Web & Cocos (TypeScript)** | [`KanniWebFramework`](https://github.com/Kanni2D/KanniWebFramework) · [`KanniWebSamples`](https://github.com/Kanni2D/KanniWebSamples) · [`KanniWebMotionSyncComponents`](https://github.com/Kanni2D/KanniWebMotionSyncComponents) · [`KanniCocosCreatorComponents`](https://github.com/Kanni2D/KanniCocosCreatorComponents) |
+| **Native C++ (CMake)** | [`KanniNativeFramework`](https://github.com/Kanni2D/KanniNativeFramework) · [`KanniNativeSamples`](https://github.com/Kanni2D/KanniNativeSamples) · [`KanniNativeMotionSyncComponents`](https://github.com/Kanni2D/KanniNativeMotionSyncComponents) |
+| **Unity & Unreal Engine 5** | [`KanniUnityComponents`](https://github.com/Kanni2D/KanniUnityComponents) (`com.kanni2d.sdk`) · [`KanniUnityMotionSyncComponents`](https://github.com/Kanni2D/KanniUnityMotionSyncComponents) · [`KanniUnrealEngineComponents`](https://github.com/Kanni2D/KanniUnrealEngineComponents) (`Kanni2D.uplugin`) |
+| **Java / Kotlin / Android** | [`KanniJavaFramework`](https://github.com/Kanni2D/KanniJavaFramework) · [`KanniJavaSamples`](https://github.com/Kanni2D/KanniJavaSamples) · [`KanniAndroidLiveWallpaper`](https://github.com/Kanni2D/KanniAndroidLiveWallpaper) |
+| **Live VTuber APIs & Tools** | [`KanniLivePluginAPI`](https://github.com/Kanni2D/KanniLivePluginAPI) · [`KanniLiveScriptAPI`](https://github.com/Kanni2D/KanniLiveScriptAPI) · [`KanniViewer`](https://github.com/Kanni2D/KanniViewer) · [`KanniPhotographyApp`](https://github.com/Kanni2D/KanniPhotographyApp) |
+
+---
+
 ## Platforms & Ecosystem
 
 | Component | Description | Platforms |
